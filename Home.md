@@ -1,10 +1,14 @@
 Welcome to the WEBC wiki!
 ==========================
 
-WEBC  is   a programming  language  invented   by  wilmix  jemin  j  in  C/C++
 
-and  core  java  at  year  2016.
+WEBC  is   a programming  language  invented   by  wilmix  jemin  j   at  year  2016.
 
+WEBC  is   a  stand  alone  programming  language   and  it's  project
+
+is  started   at  year  2004  and  ends  at  year  2016.
+
+WEBC  is  just like OAK  Programming  Langauge...
 
 
 
