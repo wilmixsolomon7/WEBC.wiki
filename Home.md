@@ -181,4 +181,8 @@ B:\Pr\webc\outputs>array.webc.exe
  shalom
 
 
+Note:  Kindly  see  Googlesite  for  more  details  about tutorial
+----
+https://sites.google.com/site/webcprogramminglanguage/webc-tutorial
+
 
